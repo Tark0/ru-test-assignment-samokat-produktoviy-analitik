@@ -1,0 +1,1 @@
+# ru-test-assignment-samokat-produktoviy-analitik
